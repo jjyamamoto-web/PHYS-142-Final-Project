@@ -14,3 +14,7 @@ The script saves the accepted events in `part_a_output/events.csv` and the run s
 ## Part A.2: Monte Carlo integration and numerical quadrature
 
 Open [`MonteCarloa).ipynb`](MonteCarloa%29.ipynb) in Jupyter and run the cells from top to bottom.
+
+## Part B: VEGAS
+
+Open [`FinalProject(B).jpynb`] in Jupyter and run the cells from top to bottom.
