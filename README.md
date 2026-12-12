@@ -18,3 +18,7 @@ Open [`MonteCarloa).ipynb`](MonteCarloa%29.ipynb) in Jupyter and run the cells f
 ## Part B: VEGAS
 
 Open [`FinalProject(B).jpynb`] in Jupyter and run the cells from top to bottom.
+
+## Part C: Analysis
+
+Import ['Monte-Carlo-AFB_Scattering.ipynb'] into [MonteCarloa).ipynb] or paste the cells at the bottom, and it'll run top to bottom.
